@@ -1,0 +1,1 @@
+Please consider donating to the development of this project and others at [paypal.me/NotNotJustin](https://paypal.me/NotNotJustin).
